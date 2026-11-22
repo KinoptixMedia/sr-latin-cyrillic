@@ -1,0 +1,54 @@
+{
+  "name": "sr-latin-cyrillic",
+  "version": "1.0.0",
+  "description": "Serbian Latin ⇄ Cyrillic transliteration that gets lj, nj, dž right — including konjugacija and nadživeti. Zero dependencies, typed, with a CLI.",
+  "keywords": [
+    "serbian",
+    "cyrillic",
+    "latin",
+    "transliteration",
+    "srpski",
+    "ćirilica",
+    "latinica",
+    "preslovljavanje",
+    "i18n"
+  ],
+  "license": "MIT",
+  "author": "Đorđe Lučić <https://github.com/KinoptixMedia>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KinoptixMedia/sr-latin-cyrillic.git"
+  },
+  "homepage": "https://github.com/KinoptixMedia/sr-latin-cyrillic#readme",
+  "bugs": "https://github.com/KinoptixMedia/sr-latin-cyrillic/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "sr-latin-cyrillic": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
